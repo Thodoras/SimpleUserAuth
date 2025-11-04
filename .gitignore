@@ -1,0 +1,21 @@
+# Build outputs
+src/**/bin/
+src/**/obj/
+tests/**/bin/
+tests/**/obj/
+
+# IDEs
+.idea/
+.vscode/
+.vs/
+.DS_Store
+*.user
+*.suo
+
+#Test results
+TestResults/
+*.coverage
+*.coveragexml
+
+# Launch settings
+src/SimpleUserAPI/Properties/launchSettings.json
